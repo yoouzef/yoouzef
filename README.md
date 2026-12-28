@@ -1,4 +1,4 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=260&text=I'm%20Jo&fontSize=34&fontAlignY=50&animation=fadeIn" width="100%" alt="header"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=260&text=Jo&fontSize=64&fontAlignY=35&desc=Cybersecurity%20%7C%20AI%20%7C%20Backend&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="header"></p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=FF2E93&center=true&vCenter=true&width=600&lines=Computer+Science+%2F+IT+Student;Network+Security+Enthusiast;Backend+Developer" alt="typing"></p>
 
@@ -11,7 +11,7 @@
 - 🐍 Write Python and C++
 - ⚙️ Build backend APIs
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Current%20Focus&fontSize=36&fontAlignY=50&animation=fadeIn" width="100%" alt="Current Focus"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Current%20Focus&fontSize=36&fontAlignY=38&animation=fadeIn" width="100%" alt="Current Focus"></p>
 
 ```javascript
 const jo = {
@@ -29,7 +29,7 @@ const jo = {
 | Programming | Python, C++ |
 | Backend Development | Node.js, NestJS, FastAPI |
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=200&text=Tech%20Stack&fontSize=22&fontAlignY=50&animation=fadeIn" width="100%" alt="Tech Stack"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Tech%20Stack&fontSize=36&fontAlignY=38&animation=fadeIn" width="100%" alt="Tech Stack"></p>
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -64,7 +64,7 @@ const jo = {
 - 🌐 A network problem is a puzzle to me
 - ⚙️ I enjoy turning ideas into working APIs
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Certificates&fontSize=36&fontAlignY=50&animation=fadeIn" width="100%" alt="Certificates"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Certificates&fontSize=36&fontAlignY=38&animation=fadeIn" width="100%" alt="Certificates"></p>
 
 <details>
 <summary><b>🎓 Click to view my Cisco certificates (9)</b></summary>
@@ -81,7 +81,7 @@ const jo = {
 
 </details>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=GitHub%20Stats&fontSize=36&fontAlignY=50&animation=fadeIn" width="100%" alt="GitHub Stats"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=GitHub%20Stats&fontSize=36&fontAlignY=38&animation=fadeIn" width="100%" alt="GitHub Stats"></p>
 
 ![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yoouzef&theme=radical)
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yoouzef&theme=radical)
