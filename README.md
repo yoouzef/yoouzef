@@ -1,4 +1,4 @@
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=260&text=Hi,%20I'm%20Jo&fontSize=60&fontAlignY=35&desc=Cybersecurity%20%7C%20AI%20%7C%20Backend&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="header"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=260&text=Hi,%20I'm%20Jo&fontSize=60&fontAlignY=35&desc=Cybersecurity%20%7C%20AI%20%7C%20Backend&descSize=20&descAlignY=57&animation=fadeIn" width="100%" alt="header"></p>
 
 <p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&color=FF2E93&center=true&vCenter=true&width=600&lines=Computer+Science+%2F+IT+Student;Network+Security+Enthusiast;Backend+Developer" alt="typing"></p>
 
@@ -9,14 +9,14 @@
 - 🔐 Learn network security and ethical hacking
 - 🌐 Configure and troubleshoot networks
 - 🐍 Write Python and C++
-- 🎮 Build computer graphics projects with OpenGL
+- ⚙️ Build backend APIs
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Current%20Focus&fontSize=36&fontAlignY=38&animation=twinkling" width="100%" alt="Current Focus"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Current%20Focus&fontSize=36&fontAlignY=50&animation=fadeIn" width="100%" alt="Current Focus"></p>
 
 ```javascript
 const jo = {
     interests: ["Cybersecurity", "AI", "Backend Development"],
-    workingOn: "Space Invaders in C++ with OpenGL/GLUT",
+    workingOn: "Network security and backend APIs",
     askMeAbout: ["Networking", "Cybersecurity", "Python"]
 };
 ```
@@ -27,9 +27,9 @@ const jo = {
 | Cybersecurity | Ethical Hacking, Network Security |
 | Networking | CCNA fundamentals, Troubleshooting |
 | Programming | Python, C++ |
-| Graphics | OpenGL, GLUT |
+| Backend Development | Node.js, NestJS, FastAPI |
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=venom&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Tech%20Stack&fontSize=36&fontAlignY=38&animation=twinkling" width="100%" alt="Tech Stack"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=soft&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Tech%20Stack&fontSize=36&fontAlignY=50&animation=fadeIn" width="100%" alt="Tech Stack"></p>
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
@@ -62,9 +62,12 @@ const jo = {
 ## 🎮 Fun Facts About Me
 - 🔐 I like knowing how things break, so I can secure them
 - 🌐 A network problem is a puzzle to me
-- 👾 I'm building a classic game from the 70s
+- ⚙️ I enjoy turning ideas into working APIs
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Certificates&fontSize=36&fontAlignY=38&animation=twinkling" width="100%" alt="Certificates"></p>
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=Certificates&fontSize=36&fontAlignY=50&animation=fadeIn" width="100%" alt="Certificates"></p>
+
+<details>
+<summary><b>🎓 Click to view my Cisco certificates (9)</b></summary>
 
 - CCNA: Introduction to Networks
 - Ethical Hacker
@@ -76,7 +79,9 @@ const jo = {
 - Network Addressing and Basic Troubleshooting
 - Python Essentials 1
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=GitHub%20Stats&fontSize=36&fontAlignY=38&animation=twinkling" width="100%" alt="GitHub Stats"></p>
+</details>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:00c6ff,35:7f5af0,70:ff2e93,100:ff8a00&fontColor=ffffff&height=150&text=GitHub%20Stats&fontSize=36&fontAlignY=50&animation=fadeIn" width="100%" alt="GitHub Stats"></p>
 
 ![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=yoouzef&theme=radical)
 ![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=yoouzef&theme=radical)
@@ -91,12 +96,13 @@ const jo = {
 ## ✍️ Random Dev Quote
 ![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
 
+## 🐍 Contribution Snake
+![Snake](https://raw.githubusercontent.com/yoouzef/yoouzef/output/github-snake-dark.svg)
+
 <p align="center">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47d/512.gif" width="90" alt="alien">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.gif" width="90" alt="alien">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6f8/512.gif" width="90" alt="alien">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47e/512.gif" width="90" alt="alien">
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47d/512.gif" width="90" alt="alien">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f47d/512.webp" width="90" alt="alien">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f6f8/512.webp" width="90" alt="ufo">
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f916/512.webp" width="90" alt="robot">
 </p>
 
 ## 🔥 Contribution Heatmap
@@ -106,7 +112,6 @@ const jo = {
 ## 🌐 Socials
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yoouzef/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yoouzef@gmail.com)
-[![University Email](https://img.shields.io/badge/University_Email-00599C?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:2400457@student.eelu.edu.eg)
 
 ## 👀 Profile Views
 ![Views](https://komarev.com/ghpvc/?username=yoouzef&color=blueviolet&style=for-the-badge)
